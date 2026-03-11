@@ -1,0 +1,10 @@
+.nextflow*
+work/
+output/
+env/healx-tech-assessment/
+env/*.tar.gz
+env/*.sif
+assets/docs/
+__pycache__/
+*.log
+*.bck
